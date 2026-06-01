@@ -1,0 +1,11 @@
+{
+  "device_id": "front-main",
+  "role": "front",
+  "static_secret": "a566c7d96dc96db84d08ef4aab3af0ef05d150d6b5790b86b1112e7505481f6d",
+  "relay_url": "ws://compassionate-transformation-production.up.railway.app/ws",
+  "version": "1.0.0",
+  "confirm_dangerous_actions": true,
+  "dangerous_actions_pin": "3777",
+  "target_local": "local-router",
+  "target_pc": "pc-home"
+}

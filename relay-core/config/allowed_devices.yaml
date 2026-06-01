@@ -1,0 +1,15 @@
+devices:
+  - device_id: front-main
+    role: front
+    enabled: true
+    static_secret: "CHANGE_ME_FRONT_SECRET"
+
+  - device_id: local-router
+    role: local
+    enabled: true
+    static_secret: "CHANGE_ME_LOCAL_SECRET"
+
+  - device_id: pc-home
+    role: pc
+    enabled: true
+    static_secret: "CHANGE_ME_PC_SECRET"

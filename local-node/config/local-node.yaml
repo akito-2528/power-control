@@ -1,0 +1,17 @@
+node:
+  device_id: local-router
+  role: local
+  static_secret: "598739603f524ffcd8d2828a9e5d56a9c826aa5807ca6ba99db805b5c9ad799b"
+  version: "1.0.0"
+
+relay:
+  url: "ws://compassionate-transformation-production.up.railway.app/ws"
+  heartbeat_interval_sec: 15
+  reconnect_delay_sec: 5
+
+wol:
+  mac: "C8:60:00:CA:C3:04"
+  interface: "br-lan"
+  broadcast_ip: "192.168.2.255"
+  port: 9
+  command: "etherwake -i br-lan C8:60:00:CA:C3:04"

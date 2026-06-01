@@ -1,0 +1,8 @@
+server:
+  heartbeat_timeout_sec: 45
+  session_ttl_sec: 900
+  replay_window_sec: 30
+
+logging:
+  level: INFO
+  audit_file: ./relay_audit.log

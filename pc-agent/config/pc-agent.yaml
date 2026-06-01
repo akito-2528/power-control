@@ -1,0 +1,23 @@
+node:
+  device_id: pc-home
+  role: pc
+  static_secret: "3e3c4348fb17e2e4d5d5bc49aa0f7a77b4c350bcb9ee3974c519d1fe5ff87cc3"
+  version: "1.0.0"
+
+relay:
+  url: "wss://compassionate-transformation-production.up.railway.app/ws"
+  heartbeat_interval_sec: 15
+  reconnect_delay_sec: 5
+
+power:
+  allow_sleep: true
+  allow_shutdown: true
+  allow_reboot: true
+
+speaker:
+  enabled: true
+  backend: "winring0"   # console | winring0
+  startup_beep: true
+  suspend_beep: true
+  shutdown_beep: true
+  reboot_double_beep: true
